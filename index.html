@@ -253,6 +253,20 @@
   .t-k{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
   .t-v{font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
 
+  /* ---------- consultoría de autor ---------- */
+  .reports__folder{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;
+    margin-top:20px;padding:20px 22px;border:1px solid var(--line-strong);
+  }
+  @media (min-width:900px){ .reports__folder{padding:22px 26px;gap:24px 40px} }
+  .reports__folder p{font-size:14px;line-height:1.55;color:var(--ink-soft);max-width:48ch}
+  .reports__folder .btn{flex:none}
+  @media (max-width:600px){ .reports__folder .btn{width:100%} }
+  .reports__note{margin-top:22px;font-size:12.5px;line-height:1.6;color:var(--muted);max-width:72ch}
+  .reports__note a{border-bottom:1px solid var(--line-strong);transition:border-color .2s ease,color .2s ease}
+  .reports__note a:hover{border-color:var(--ink);color:var(--accent)}
+
+
   /* ---------- recursos ---------- */
   .resources{display:grid;grid-template-columns:1fr;border-top:1px solid var(--ink)}
   @media (min-width:640px){ .resources{grid-template-columns:1fr 1fr} }
@@ -511,6 +525,25 @@
           <li><span class="t-k">Gremio</span><span class="t-v">Director Ejecutivo de Fedecámaras Anzoátegui</span></li>
           <li><span class="t-k">Atención</span><span class="t-v">Directa y personalizada</span></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONSULTORÍA DE AUTOR ===================== -->
+  <section class="section section--ruled" id="consultoria-de-autor">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Consultoría de autor</p>
+        <h2>Informes de autor.</h2>
+        <p class="lead" style="margin-top:20px">Investigación propia de Orlando Suárez, no resúmenes por encargo. La colección completa vive en una carpeta de Drive: lo que se sume allí aparece sin tocar esta página.</p>
+      </div>
+
+      <div class="reports__folder">
+        <p>Todos los informes, incluidos los que se vayan sumando.</p>
+        <a class="btn" href="https://drive.google.com/drive/folders/1sv4Y2jjpf82ijBFr_13rDLIEV7MQ4Txj" target="_blank" rel="noopener">
+          Ver los informes en Drive
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
       </div>
     </div>
   </section>
