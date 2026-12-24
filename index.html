@@ -21,7 +21,7 @@
     --surface:#FFFFFF;
     --ink:#14161A;
     --ink-soft:#2C3037;
-    --muted:#6A7078;
+    --muted:#6E6A63;
     --line:#E3DFD5;
     --line-strong:#CFC9BB;
     --accent:#8F7240;
@@ -319,6 +319,7 @@
   }
   .form .btn{width:100%;margin-top:6px;padding:17px 26px}
   .form__note{font-size:12px;line-height:1.6;color:var(--muted);margin-top:4px}
+  .form__note:empty{display:none}
 
   .channels{border-top:1px solid var(--ink)}
   .channel{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -534,14 +535,14 @@
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Consultoría de autor</p>
-        <h2>Informes de autor.</h2>
-        <p class="lead" style="margin-top:20px">Investigación propia de Orlando Suárez, no resúmenes por encargo. La colección completa vive en una carpeta de Drive: lo que se sume allí aparece sin tocar esta página.</p>
+        <h2>Obra de autor.</h2>
+        <p class="lead" style="margin-top:20px">Investigación propia de Orlando Suárez, escrita para quien tiene que decidir. Informes sectoriales, manuales de gestión y guías técnicas que ordenan un problema complejo y lo dejan listo para usarse en una junta, un comité o una operación.</p>
       </div>
 
       <div class="reports__folder">
-        <p>Todos los informes, incluidos los que se vayan sumando.</p>
+        <p>Informes, manuales y guías, en una misma carpeta.</p>
         <a class="btn" href="https://drive.google.com/drive/folders/1sv4Y2jjpf82ijBFr_13rDLIEV7MQ4Txj" target="_blank" rel="noopener">
-          Ver los informes en Drive
+          Ver la colección en Drive
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
         </a>
       </div>
@@ -631,12 +632,10 @@
           </div>
 
           <button class="btn" type="submit" id="submitBtn">
-            Enviar por WhatsApp
+            Enviar solicitud
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </button>
-          <p class="form__note" id="formNote">
-            Al enviar, se abre WhatsApp con el mensaje ya redactado. No se guarda ningún dato en esta página.
-          </p>
+          <p class="form__note" id="formNote" aria-live="polite"></p>
         </form>
 
         <aside>
